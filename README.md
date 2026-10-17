@@ -5,6 +5,5 @@ Systems Engineering student at Universidad EAFIT, interested in backend developm
 ## About me
 
 - Systems Engineering student at Universidad EAFIT
-- Focused on backend development and system design
-- Interested in AI, performance, and distributed systems
+- Focused on AI, backend development and system design
 - Spanish native | English C1 | French A1
